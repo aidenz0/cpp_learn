@@ -1,0 +1,45 @@
+# macOS
+.DS_Store
+
+# IDE
+.idea/
+.vscode/
+
+# 构建目录与产物
+cmake-build-debug/
+cmake-build-release/
+build/
+.cache/
+
+# 调试符号目录
+*.dSYM/
+
+# 编译生成的可执行文件（无扩展名二进制）
+/main
+/16_cpp_pointer/ptr
+/17_ref/ref
+/17_ref/ref2
+/18_class/class_demo
+/18_class/Log_demo
+/24_enum/Log_enum_demo
+/25_Constructor_demo/Constructor_demo
+/28_virtual_function_demo/virtul_function_demo
+/29_pure_virtual_function_demo/PureVirtualFunctionDemo
+/34_const_demo/const_demo
+/34_const_demo/const_demo2
+/35_mutable_demo/muteble_demo
+/36_member_init_list/member_init_list_demo
+/37_ternary_operator_demo/ternary_operator
+/38_stack_heap_demo/stack_heap_demo
+/39_new_demo/new_demo
+/41_operator_demo/operator_demo
+/45_copy_constructor_demo/copy_constructor_demo
+/47_vector_demo/vector_demo
+/47_vector_demo/vector_optim_demo
+/static_in_struct_demo/MeyersSingleton
+/static_in_struct_demo/Static_demo
+/static_in_struct_demo/Static_demo2
+
+# 常见目标文件
+*.o
+*.out
