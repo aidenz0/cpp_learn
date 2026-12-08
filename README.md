@@ -46,6 +46,7 @@ gdb ./build/vector_demo   # 需要调试时
 ./run.sh 18_class/class_demo.cpp
 
 `run.sh` 会用 `g++ -std=c++17 -g -Wall` 编译到 `/tmp` 并直接运行，不污染源码目录。
+```
 
 ## 目录说明
 
