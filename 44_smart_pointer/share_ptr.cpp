@@ -2,6 +2,7 @@
 // Created by 张镇 on 2026/12/5.
 //
 #include <iostream>
+#include <memory>
 class Entity {
     public:
     Entity() {

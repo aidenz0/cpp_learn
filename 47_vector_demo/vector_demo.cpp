@@ -26,4 +26,7 @@ int main() {
     vetrexes.clear();
     std::cout << vetrexes.size() << std::endl;
     return 0;
+
+
+    
 }
