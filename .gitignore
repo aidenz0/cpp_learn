@@ -36,6 +36,8 @@ build/
 /45_copy_constructor_demo/copy_constructor_demo
 /47_vector_demo/vector_demo
 /47_vector_demo/vector_optim_demo
+/53_template_demo/template_demo
+/54_heap_and_stack_demo/heap_stack_demo
 /static_in_struct_demo/MeyersSingleton
 /static_in_struct_demo/Static_demo
 /static_in_struct_demo/Static_demo2
