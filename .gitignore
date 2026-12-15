@@ -45,3 +45,5 @@ build/
 # 常见目标文件
 *.o
 *.out
+/56_auto_demo/auto_demo
+/55_macro_demo/macro_demo
