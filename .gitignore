@@ -47,3 +47,4 @@ build/
 *.out
 /56_auto_demo/auto_demo
 /55_macro_demo/macro_demo
+/58_func_ptr_demo/func_ptr_demo
