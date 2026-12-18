@@ -48,3 +48,10 @@ build/
 /56_auto_demo/auto_demo
 /55_macro_demo/macro_demo
 /58_func_ptr_demo/func_ptr_demo
+/63_timing_demo/timing_demo2
+/63_timing_demo/timing_demo
+/61_namespace_demo/namespace_demo
+/59_lambda_demo/lambda_demo
+/62_threads_demo/threads_demo
+/64_multidimensional_array_demo/multidimensional_array_demo
+/65_sort_demo/sort_demo
